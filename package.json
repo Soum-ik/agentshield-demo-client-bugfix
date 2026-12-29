@@ -1,0 +1,14 @@
+{
+  "name": "agentshield-demo-client-bugfix",
+  "version": "1.8.0",
+  "private": true,
+  "description": "Harmless AgentShield demo: a client's checkout with one bug, whose tests take secrets, but only AgentShield's fake ones.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "zod": "^4.0.0"
+  }
+}
